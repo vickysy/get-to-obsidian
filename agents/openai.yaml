@@ -1,0 +1,4 @@
+interface:
+  display_name: "Get笔记到 Obsidian"
+  short_description: "把 Get笔记按主题、时间范围或知识库同步到 Obsidian，保留原始证据并生成整理卡。"
+  default_prompt: "请用 $get-to-obsidian 获取我指定范围的 Get笔记，并整理到我的 Obsidian。"

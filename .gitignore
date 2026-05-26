@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+*.log
+getnote-results.json
+getnote-all.json
+getnote-week.json
